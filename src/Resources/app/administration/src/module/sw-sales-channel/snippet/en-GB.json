@@ -1,0 +1,8 @@
+{
+    "sw-sales-channel": {
+        "detail": {
+            "labelInputPriority": "Priority",
+            "helpTextPriority": "The priority of the sales channel domain. The lower the number, the higher the domain will be in the list."
+        }
+    }
+}

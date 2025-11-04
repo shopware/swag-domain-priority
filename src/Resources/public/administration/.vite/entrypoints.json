@@ -1,0 +1,23 @@
+{
+  "base": "/bundles/swagdomainpriority/administration/",
+  "entryPoints": {
+    "swag-domain-priority": {
+      "css": [],
+      "dynamic": [],
+      "js": [
+        "/bundles/swagdomainpriority/administration/assets/swag-domain-priority-D9ndhEkn.js"
+      ],
+      "legacy": false,
+      "preload": []
+    }
+  },
+  "legacy": false,
+  "metadatas": {},
+  "version": [
+    "7.1.0",
+    7,
+    1,
+    0
+  ],
+  "viteServer": null
+}

@@ -1,0 +1,32 @@
+{
+    "name": "swag-domain-priority/swag-domain-priority",
+    "description": "Plugin to prioritize domains in sales channel domains",
+    "type": "shopware-platform-plugin",
+    "version": "1.0.0",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Shopware AG"
+        }
+    ],
+    "require": {
+        "shopware/core": "~6.5.0"
+    },
+    "extra": {
+        "shopware-plugin-class": "SwagDomainPriority\\SwagDomainPriority",
+        "label": {
+            "de-DE": "Domain Priorität",
+            "en-GB": "Domain Priority"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "SwagDomainPriority\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SwagDomainPriority\\Tests\\": "tests/"
+        }
+    }
+}

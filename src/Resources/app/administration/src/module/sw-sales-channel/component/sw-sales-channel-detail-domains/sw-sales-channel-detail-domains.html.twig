@@ -1,0 +1,20 @@
+{% block sw_sales_channel_detail_domains_create_modal_content %}
+    {% parent() %}
+
+    {%block sw_sales_channel_detail_domains_create_modal_content_priority_field %}
+    <sw-container>
+        <sw-number-field
+            :label="$tc('sw-sales-channel.detail.labelInputPriority')"
+            numberType="int"
+            :step="1"
+            :min="0"
+            size="medium"
+            autocomplete="off"
+            name="sw-field--domain-priority"
+            :help-text="$tc('sw-sales-channel.detail.helpTextPriority')"
+            :value="currentDomain.customFields?.priority ?? 0"
+            @input-change="onPriorityUpdate"
+        />
+    </sw-container>
+    {% endblock %}
+{% endblock %}
